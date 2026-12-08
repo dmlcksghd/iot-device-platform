@@ -1,0 +1,9 @@
+rootProject.name = 'iot-device-platform'
+
+dependencyResolutionManagement {
+    repositories {
+        mavenCentral()
+    }
+}
+
+include 'platform-api', 'device-simulator'

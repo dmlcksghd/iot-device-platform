@@ -1,0 +1,14 @@
+plugins {
+    id 'application'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(libs.versions.java.get())
+        vendor = JvmVendorSpec.ADOPTIUM
+    }
+}
+
+application {
+    mainClass = 'io.github.dmlcksghd.iot.simulator.DeviceSimulatorApplication'
+}
