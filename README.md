@@ -27,6 +27,16 @@
 
 버전과 선택 이유는 [결정 기록](docs/adr/)에 정리합니다.
 
+## 빌드와 실행
+
+JDK 25 Temurin이 필요합니다. Gradle은 Wrapper가 알아서 내려받습니다. 서버 `platform-api`와 가상 기기 `device-simulator`는 따로 실행합니다. 모듈을 나눈 이유는 [ADR-003](docs/adr/0003-modules.md)에 있습니다.
+
+```bash
+./gradlew build
+./gradlew :platform-api:bootRun
+./gradlew :device-simulator:run
+```
+
 ## 기여 규칙
 
 브랜치, 커밋, PR, 코드 규칙은 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다.
